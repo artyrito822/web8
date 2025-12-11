@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <div class="menu">
+        <a href="#top">Вгору</a>
+        <a href="#section1">Про мене</a>
+        <a href="#section2">Мої роботи</a>
+        <a href="#section3">JS Тест</a>
+    </div>
+
+    <div class="content" id="top">
+        <h1>Лабораторна робота: Посилання та Кнопки</h1>
+
+        <h2 id="section1">Розділ 1: Трохи тексту</h2>
+        <p>
+            Це приклад сторінки з великою кількістю тексту, щоб можна було перевірити, як працюють якірні посилання. 
+            Веб-дизайн — це дуже цікава сфера. Ми вчимося робити гарні сайти.
+            Зараз ми розглядаємо, як перетворити звичайне посилання на красиву кнопку за допомогою CSS.
+            Це дозволяє зробити інтерфейс більш зручним для користувача.
+        </p>
+        <p>
+            Тут просто текст-риба, щоб зайняти місце на екрані. 
+            Треба писати багато коду, щоб стати програмістом. 
+            HTML відповідає за структуру, а CSS за вигляд.
+        </p>
+        <br><br><br>
+        <p>Ще трохи відступу, щоб скрол працював краще...</p>
+        <br><br><br>
+
+        <h2 id="section2">Розділ 2: Посилання на інші документи (Кнопки)</h2>
+        <p>Ось мої попередні лабораторні роботи. Натисніть на кнопку, щоб відкрити:</p>
+
+        <a href="https://artyrito822.github.io/web7/" class="btn-simple">Завдання "Великий текст"</a>
+
+        <br><br>
+        <p>А це кнопка, зроблена через генератор кнопок (складніший стиль):</p>
+        
+        <a href="https://artyrito822.github.io/web6/" class="btn-cool">Завдання "Таблиці"</a>
+
+        <h2 id="section3">Розділ 3: Кнопка JavaScript</h2>
+        <p>Ця кнопка не веде на іншу сторінку, а запускає дію:</p>
+
+        <button class="btn-js" onclick="showMessage()">Натисни мене!</button>
+
+        <br><br><br><br><br>
+        <p>Кінець сторінки.</p>
+        <a href="#top">Повернутися на початок</a>
+    </div>
+
+    <script>
+        function showMessage() {
+            alert('Працює!');
+            document.body.style.backgroundColor = "lightblue";
+        }
+    </script>
+
+</body>
+</html>
